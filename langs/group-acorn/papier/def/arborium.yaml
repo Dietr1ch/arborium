@@ -1,0 +1,23 @@
+repo: https://github.com/tree-sitter/tree-sitter-json
+commit: 001c28d7a29832b06b0e831ec77845553c89b56d
+license: MIT
+
+grammars:
+  - id: papier
+    name: Papier
+    tag: data
+    tier: 2
+    icon: mdi:code-json
+    aliases:
+      - pp
+
+    inventor: Dietrich Daroch
+    year: 2026
+    description: "Lightweight data interchange format; see the <a href=\"https://papier-lang.github.io/papier/\">papier-lang website</a>."
+    link: https://papier-lang.github.io/papier/
+    trivia: "The language is cool, but telling people you'll show them your big pp file will have varying outcomes"
+    samples:
+      - path: samples/tiny.pp
+        description: A tiny Papier file.
+        link: https://github.com/papier-lang/papier/blob/master/examples/tiny.pp
+        license: MIT
